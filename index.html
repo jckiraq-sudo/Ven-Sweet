@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ven Sweet Menu</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #fff8f5;
+        color: #444;
+    }
+    header {
+        background-color: #ff85a1;
+        color: white;
+        text-align: center;
+        padding: 30px 10px;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 2.8rem;
+    }
+    header p {
+        font-size: 1.2rem;
+        font-style: italic;
+    }
+    nav {
+        background-color: #ffe0e9;
+        padding: 12px;
+        text-align: center;
+    }
+    nav a {
+        color: #ff4b6e;
+        text-decoration: none;
+        font-weight: bold;
+        margin: 0 12px;
+        font-size: 1.1rem;
+        transition: 0.3s;
+    }
+    nav a:hover {
+        color: #b83a56;
+    }
+    .menu-section {
+        max-width: 1100px;
+        margin: auto;
+        padding: 20px;
+    }
+    .menu-category {
+        margin-bottom: 50px;
+    }
+    .menu-category h2 {
+        border-bottom: 3px solid #ff85a1;
+        padding-bottom: 8px;
+        margin-bottom: 20px;
+        color: #ff4b6e;
+    }
+    .item-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    .menu-item {
+        background-color: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+    .menu-item img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+    .menu-item:hover {
+        transform: translateY(-5px);
+    }
+    .menu-details {
+        padding: 15px;
+        text-align: center;
+    }
+    .menu-details h3 {
+        margin: 0;
+        font-size: 1.2rem;
+        color: #333;
+    }
+    .price {
+        color: #ff4b6e;
+        font-weight: bold;
+        margin-top: 5px;
+        display: block;
+    }
+    footer {
+        background-color: #ff85a1;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🍰 Ven Sweet</h1>
+    <p>Delicious Cakes, Juices & More!</p>
+</header>
+
+<nav>
+    <a href="#juices">Juices</a>
+    <a href="#cakes">Cakes</a>
+    <a href="#poundcakes">Pound Cakes</a>
+    <a href="#weddingcakes">Wedding Cakes</a>
+    <a href="#baklava">Baklava</a>
+    <a href="#others">Others</a>
+</nav>
+
+<div class="menu-section">
+
+    <div class="menu-category" id="juices">
+        <h2>Fresh Juices</h2>
+        <div class="item-grid">
+            <div class="menu-item">
+                <img src="./images/360_F_74173277_zJV3IktkJX8jfJ6KNbotZmGXgAkw2Yes.jpg" alt="Orange Juice">
+                <div class="menu-details">
+                    <h3>Orange Juice</h3>
+                    <span class="price">$3.00</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="./images/istockphoto-951213864-612x612.jpg" alt="Strawberry Smoothie">
+                <div class="menu-details">
+                    <h3>Strawberry Smoothie</h3>
+                    <span class="price">$4.50</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-category" id="cakes">
+        <h2>Cakes</h2>
+        <div class="item-grid">
+            <div class="menu-item">
+                <img src="./images/cream-drop-chocolate-cake-1-kg-eggless_1.webp" alt="Chocolate Cake">
+                <div class="menu-details">
+                    <h3>Chocolate Cake</h3>
+                    <span class="price">$5.00</span>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="Vanilla Cake">
+                <div class="menu-details">
+                    <h3>Vanilla Cake</h3>
+                    <span class="price">$4.80</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-category" id="poundcakes">
+        <h2>Pound Cakes</h2>
+        <div class="item-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1617196039936-6bbd3ee1c96a" alt="Classic Pound Cake">
+                <div class="menu-details">
+                    <h3>Classic Pound Cake</h3>
+                    <span class="price">$4.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-category" id="weddingcakes">
+        <h2>Wedding Cakes</h2>
+        <div class="item-grid">
+            <div class="menu-item">
+                <img src="./images/wedding-cake-decorated-with-red-roses_8353-10486.avif" alt="Elegant Wedding Cake">
+                <div class="menu-details">
+                    <h3>Elegant Wedding Cake</h3>
+                    <span class="price">$150.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-category" id="baklava">
+        <h2>Baklava</h2>
+        <div class="item-grid">
+            <div class="menu-item">
+                <img src="./images/traditional-ramadan-ottoman-cuisine-desserts-600nw-2581360897.webp" alt="Baklava">
+                <div class="menu-details">
+                    <h3>Classic Baklava</h3>
+                    <span class="price">$3.50</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-category" id="others">
+        <h2>Other Sweets</h2>
+        <div class="item-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1625240287689-65b248d1f6a4" alt="Macarons">
+                <div class="menu-details">
+                    <h3>Macarons</h3>
+                    <span class="price">$5.50</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2025 Ven Sweet | Made with ❤️ for dessert lovers</p>
+</footer>
+
+</body>
+</html>
